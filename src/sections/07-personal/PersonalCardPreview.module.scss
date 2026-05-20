@@ -1,0 +1,122 @@
+.wrap {
+  @include flex-col;
+  gap: $space-3;
+  position: sticky;
+  top: $space-7;
+  align-self: start;
+}
+
+.eyebrow { @include eyebrow; }
+
+.card {
+  @include flex-col;
+  gap: $space-3;
+  padding: $space-6;
+  background: $bg-surface;
+  border-radius: $radius-lg;
+  box-shadow:
+    0 1px 0 rgba(75, 21, 40, 0.04),
+    0 4px 24px rgba(75, 21, 40, 0.08),
+    0 0 0 1px $line;
+}
+
+.cardHeader {
+  @include flex-between;
+  align-items: baseline;
+  padding-bottom: $space-2;
+  border-bottom: $border-subtle;
+}
+
+.cardTag {
+  font-family: $font-mono;
+  font-size: 11px;
+  color: $accent;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: $weight-medium;
+}
+
+.cardClass {
+  font-family: $font-mono;
+  font-size: 10px;
+  color: $ink-faint;
+  letter-spacing: 0.04em;
+}
+
+.cardTitle {
+  font-family: $font-display;
+  font-size: $text-lg;
+  font-weight: $weight-medium;
+  color: $ink;
+  line-height: 1.25;
+  padding-bottom: $space-3;
+  border-bottom: $border-subtle;
+}
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  @include flex-col;
+  gap: $space-3;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  gap: $space-3;
+  align-items: baseline;
+}
+
+.stepNum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: $accent;
+  color: white;
+  border-radius: 50%;
+  font-family: $font-mono;
+  font-size: 11px;
+  font-weight: $weight-medium;
+}
+
+.stepBody { @include flex-col; gap: 2px; min-width: 0; }
+
+.stepLabel {
+  @include eyebrow;
+  color: $accent;
+}
+
+.stepBody p {
+  margin: 0;
+  @include body-paragraph;
+  font-size: $text-sm;
+  color: $ink;
+}
+
+.stepEmpty {
+  color: $ink-faint !important;
+  font-style: italic;
+}
+
+.cardFooter {
+  margin-top: $space-2;
+  padding-top: $space-2;
+  border-top: $border-subtle;
+  font-family: $font-mono;
+  font-size: 9px;
+  color: $ink-faint;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.hint {
+  @include body-paragraph;
+  font-size: $text-xs;
+  color: $ink-soft;
+  font-style: italic;
+  text-align: center;
+}

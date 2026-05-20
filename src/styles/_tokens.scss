@@ -1,0 +1,105 @@
+// ═══════════════════════════════════════════════════════════════════
+// M07 · Dialogue Design Tokens
+// Conversational warmth. Curved corners (16px). Soft rose surfaces.
+// No serif (back to Heebo). No dotted borders. Quotes feel like
+// dialogue bubbles. The module reads as a conversation.
+// ═══════════════════════════════════════════════════════════════════
+
+// ── PALETTE ────────────────────────────────────────────────────
+$bg-canvas:        #FCF6F7;
+$bg-surface:       #FFFFFF;
+$bg-subtle:        #FCE8EC;
+$bg-deep:          #2A1A1F;
+
+$ink:              #2A1A1F;
+$ink-mid:          #5A4248;
+$ink-soft:         #7E6770;
+$ink-faint:        #B59DA5;
+
+$line:             #F0DDE2;
+$line-soft:        rgba(42, 26, 31, 0.06);
+$line-strong:      rgba(42, 26, 31, 0.14);
+
+$accent:           #C44B6A;
+$accent-deep:      #9A3853;
+$accent-soft:      rgba(196, 75, 106, 0.12);
+$accent-faint:     rgba(196, 75, 106, 0.05);
+
+$success:          #4A8F3F;
+$success-soft:     rgba(74, 143, 63, 0.08);
+
+// ── TYPOGRAPHY ─────────────────────────────────────────────────
+// Heebo throughout — conversational warmth needs sans-serif.
+// (No Frank Ruhl Libre — that was M06's scholarly choice.)
+$font-display:     'Heebo', system-ui, sans-serif;
+$font-body:        'Heebo', system-ui, sans-serif;
+$font-mono:        'IBM Plex Mono', ui-monospace, monospace;
+
+$weight-light:     300;
+$weight-regular:   400;
+$weight-medium:    500;
+
+$text-xs:          12px;
+$text-sm:          14px;
+$text-base:        15px;
+$text-md:          17px;
+$text-lg:          20px;
+$text-xl:          26px;
+$text-2xl:         32px;
+$text-3xl:         42px;
+$text-4xl:         56px;
+
+$leading-tight:    1.15;
+$leading-body:     1.6;
+$leading-loose:    1.75;
+
+// ── SPACING ────────────────────────────────────────────────────
+$space-0:          0;
+$space-1:          4px;
+$space-2:          8px;
+$space-3:          12px;
+$space-4:          16px;
+$space-5:          24px;
+$space-6:          32px;
+$space-7:          48px;
+$space-8:          64px;
+$space-9:          96px;
+$space-10:         128px;
+
+// ── SHAPES ─────────────────────────────────────────────────────
+// Dialogue feel — bigger radii. Cards round to 16px like message bubbles.
+$radius-sm:        6px;
+$radius-md:        12px;
+$radius-lg:        16px;
+$radius-xl:        20px;
+$radius-pill:      999px;
+
+// ── BORDERS ────────────────────────────────────────────────────
+// Solid soft hairlines. Surfaces do the heavy lifting via rose tints.
+$border-hair:      1px solid $line;
+$border-subtle:    1px solid $line-soft;
+
+// ── SHADOWS ────────────────────────────────────────────────────
+$shadow-none:      none;
+$shadow-hairline:  0 1px 0 rgba(42, 26, 31, 0.04);
+$shadow-card:      0 1px 3px rgba(196, 75, 106, 0.06);
+
+// ── MOTION ─────────────────────────────────────────────────────
+$dur-fast:         0.15s;
+$dur-base:         0.25s;
+$dur-slow:         0.45s;
+
+$ease-out:         cubic-bezier(0.22, 1, 0.36, 1);
+$ease-in-out:      cubic-bezier(0.65, 0, 0.35, 1);
+
+// ── BREAKPOINTS ────────────────────────────────────────────────
+$bp-sm:            480px;
+$bp-md:            768px;
+$bp-lg:            1024px;
+$bp-xl:            1280px;
+
+// ── LAYOUT WIDTHS ──────────────────────────────────────────────
+// Narrow editorial column. Workshop book reads narrow.
+$content-narrow:   620px;
+$content-base:     720px;
+$content-wide:     880px;

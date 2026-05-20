@@ -1,0 +1,82 @@
+.section { @include flex-col; gap: $space-5; }
+
+.eyebrow { @include eyebrow; }
+
+.title {
+  @include headline-section;
+  font-weight: $weight-light;
+
+  em {
+    @include accent-underline;
+    font-style: normal;
+  }
+}
+
+// ── TWO BUBBLES ────────────────────────────────────────────────
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-4;
+
+  @media (max-width: $bp-md) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.bubble {
+  @include flex-col;
+  gap: $space-2;
+  padding: $space-5;
+  background: $bg-subtle;
+  border-radius: $radius-lg;
+  border-bottom-inline-end-radius: 4px; // chat-bubble tail
+  position: relative;
+
+  p {
+    @include body-paragraph;
+    color: $ink;
+    margin: 0;
+
+    em {
+      @include accent-underline;
+      font-style: normal;
+    }
+  }
+}
+
+.bubbleAccent {
+  background: $accent-soft;
+  border-bottom-inline-end-radius: $radius-lg;
+  border-bottom-inline-start-radius: 4px;
+}
+
+.bubbleLabel {
+  @include eyebrow;
+  color: $ink-soft;
+
+  .bubbleAccent & { color: $accent-deep; }
+}
+
+// ── TAKEAWAY ───────────────────────────────────────────────────
+.takeaway {
+  @include flex-col;
+  gap: $space-3;
+  padding: $space-5;
+  background: $bg-surface;
+  border-radius: $radius-md;
+  border: $border-hair;
+
+  p {
+    @include body-paragraph;
+    color: $ink;
+    margin: 0;
+  }
+
+  strong { color: $accent-deep; font-weight: $weight-medium; }
+  em { font-style: italic; color: $ink; }
+}
+
+.next {
+  font-style: italic;
+  color: $ink-mid !important;
+}

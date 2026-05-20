@@ -1,0 +1,166 @@
+.section {
+  @include flex-col;
+  gap: $space-3;
+  margin-top: $space-5;
+  padding: $space-6;
+  background: $accent-soft;
+  border-radius: $radius-lg;
+}
+
+.eyebrow { @include eyebrow; color: $accent-deep; }
+
+.title { @include headline-section; font-weight: $weight-light; }
+
+.note {
+  @include body-paragraph;
+  font-size: $text-sm;
+
+  strong { font-weight: $weight-medium; color: $accent-deep; }
+}
+
+.btn {
+  @include btn-primary;
+  align-self: start;
+  margin-top: $space-3;
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  border-radius: $radius-pill;
+
+  svg { font-size: 16px; }
+}
+
+.empty {
+  @include body-paragraph;
+  font-size: $text-sm;
+  color: $accent-deep;
+  font-style: italic;
+}
+
+// ── PRINT PAGE (A4 with centered A6 card + crop marks) ─────────
+.printPage {
+  position: relative;
+  background: white;
+  padding: 38mm 50mm;
+  min-height: 297mm;
+  font-family: $font-body;
+  color: $ink;
+}
+
+.card {
+  padding: 14mm;
+  background: white;
+  border-radius: 4mm;
+  box-shadow: 0 0 0 0.5pt #C44B6A;
+  max-width: 105mm;  // A6 width
+  margin: 0 auto;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 6pt;
+  border-bottom: 0.5pt solid #F2D9DF;
+  margin-bottom: 10pt;
+}
+
+.cardTag {
+  font-family: $font-mono;
+  font-size: 9pt;
+  color: $accent;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 500;
+}
+
+.cardClass {
+  font-family: $font-mono;
+  font-size: 8pt;
+  color: $ink-faint;
+  letter-spacing: 0.04em;
+}
+
+.cardTitle {
+  font-family: $font-display;
+  font-size: 16pt;
+  font-weight: 500;
+  color: $ink;
+  line-height: 1.25;
+  padding-bottom: 8pt;
+  border-bottom: 0.5pt solid #F2D9DF;
+  margin-bottom: 10pt;
+}
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9pt;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 18pt 1fr;
+  gap: 8pt;
+  align-items: baseline;
+}
+
+.stepNum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18pt;
+  height: 18pt;
+  background: $accent;
+  color: white;
+  border-radius: 50%;
+  font-family: $font-mono;
+  font-size: 9pt;
+  font-weight: 500;
+}
+
+.stepLabel {
+  font-family: $font-mono;
+  font-size: 8pt;
+  color: $accent;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 500;
+}
+
+.stepText {
+  margin: 2pt 0 0;
+  font-family: $font-body;
+  font-size: 10pt;
+  line-height: 1.55;
+  color: $ink;
+}
+
+.cardFooter {
+  margin-top: 12pt;
+  padding-top: 6pt;
+  border-top: 0.5pt solid #F2D9DF;
+  font-family: $font-mono;
+  font-size: 7pt;
+  color: $ink-faint;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+// ── CROP MARKS ─────────────────────────────────────────────────
+.cropMarkTL, .cropMarkTR, .cropMarkBL, .cropMarkBR {
+  position: absolute;
+  width: 8mm;
+  height: 8mm;
+  border: 0;
+  pointer-events: none;
+}
+
+.cropMarkTL { top: 32mm; left: 44mm;  border-top: 0.4pt solid #999; border-left: 0.4pt solid #999; }
+.cropMarkTR { top: 32mm; right: 44mm; border-top: 0.4pt solid #999; border-right: 0.4pt solid #999; }
+.cropMarkBL { bottom: 32mm; left: 44mm;  border-bottom: 0.4pt solid #999; border-left: 0.4pt solid #999; }
+.cropMarkBR { bottom: 32mm; right: 44mm; border-bottom: 0.4pt solid #999; border-right: 0.4pt solid #999; }

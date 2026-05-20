@@ -1,0 +1,57 @@
+.section {
+  @include flex-col;
+  gap: $space-4;
+  padding: $space-5;
+  background: $bg-surface;
+  border-radius: $radius-lg;
+  box-shadow: 0 1px 0 rgba(75, 21, 40, 0.04), 0 0 0 1px $line;
+}
+
+.eyebrow { @include eyebrow; }
+
+.field {
+  @include flex-col;
+  gap: $space-2;
+}
+
+.fieldLabel {
+  display: flex;
+  align-items: baseline;
+  gap: $space-2;
+  font-family: $font-body;
+  font-size: $text-sm;
+  color: $ink;
+  font-weight: $weight-medium;
+
+  em {
+    font-style: italic;
+    color: $ink-soft;
+    font-weight: $weight-light;
+    font-size: $text-xs;
+  }
+}
+
+.fieldNum {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  background: $accent;
+  color: white;
+  border-radius: 50%;
+  font-family: $font-mono;
+  font-size: 11px;
+  font-weight: $weight-medium;
+}
+
+.input    { @include field-base; border-radius: $radius-md; }
+.textarea { @include field-base; border-radius: $radius-md; resize: vertical; line-height: $leading-loose; }
+
+.tip {
+  @include body-paragraph;
+  font-size: $text-xs;
+  color: $ink-soft;
+  font-style: italic;
+  margin-top: $space-1;
+}

@@ -1,0 +1,132 @@
+.section { @include flex-col; gap: $space-6; }
+
+.head { @include flex-col; gap: $space-3; }
+
+.eyebrow { @include eyebrow; }
+.title   { @include headline-section; font-weight: $weight-light; }
+
+.lede {
+  @include lede;
+  max-width: $content-narrow;
+
+  em {
+    @include accent-underline;
+    font-style: normal;
+  }
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  @include flex-col;
+  gap: $space-5;
+}
+
+.item {
+  @include flex-col;
+  gap: $space-3;
+  padding: $space-5 $space-6;
+  background: $bg-surface;
+  border-radius: $radius-lg;
+  box-shadow: 0 1px 0 rgba(75, 21, 40, 0.04), 0 0 0 1px $line;
+}
+
+.itemHead {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: $space-3;
+  align-items: baseline;
+  padding-bottom: $space-3;
+  border-bottom: $border-subtle;
+}
+
+.num {
+  font-family: $font-display;
+  font-size: $text-2xl;
+  font-weight: $weight-light;
+  color: $accent;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+}
+
+.itemName {
+  font-family: $font-display;
+  font-size: $text-lg;
+  font-weight: $weight-medium;
+  color: $ink;
+  line-height: 1.2;
+}
+
+.itemEn {
+  @include eyebrow;
+  text-transform: none;
+  letter-spacing: 0.04em;
+  color: $ink-soft;
+  font-size: 11px;
+}
+
+.concept {
+  @include body-paragraph;
+  font-size: $text-base;
+}
+
+// ── EXAMPLES (this / not this) ─────────────────────────────────
+.examples {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-3;
+
+  @media (max-width: $bp-sm) { grid-template-columns: 1fr; }
+}
+
+.exBox {
+  @include flex-col;
+  gap: $space-1;
+  padding: $space-3 $space-4;
+  border-radius: $radius-md;
+
+  p {
+    margin: 0;
+    font-family: $font-body;
+    font-size: $text-sm;
+    line-height: $leading-loose;
+    color: $ink;
+  }
+}
+
+.exLabel {
+  @include eyebrow;
+  font-size: 10px;
+}
+
+.exYes {
+  background: $accent-soft;
+  border-bottom-inline-end-radius: 4px; // chat-bubble tail
+
+  .exLabel { color: $accent-deep; }
+}
+
+.exNo {
+  background: rgba(75, 21, 40, 0.05);
+  border-bottom-inline-start-radius: 4px;
+
+  .exLabel { color: $ink-soft; }
+
+  p { color: $ink-mid; text-decoration: line-through; text-decoration-color: $ink-faint; }
+}
+
+.why {
+  @include body-paragraph;
+  font-size: $text-sm;
+  font-style: italic;
+  color: $ink-mid;
+  padding-top: $space-2;
+  border-top: $border-subtle;
+
+  span {
+    color: $accent;
+    font-weight: $weight-medium;
+    font-style: normal;
+  }
+}
